@@ -1,126 +1,104 @@
 ## NYC Air Quality & Urban Tree Mapping Dashboard
 
-🌳 Project Summary
+# 🌳 Urban Tree Distribution & Air Quality Analysis – NYC
 
-This project examines spatial relationships between urban tree coverage, species diversity, and air pollution levels across New York City community districts through interactive Tableau dashboards.
+## 📌 Overview
 
-The objective is not to establish causation, but to identify geographic patterns and statistical associations that may support discussions in urban planning, environmental equity, and public health. By integrating NYC’s Street Tree Census data with district-level air pollution metrics (PM2.5 and NO₂), the analysis delivers insight through structured visual exploration and spatial storytelling.
+This project explores spatial relationships between urban tree density, species diversity, and air pollution levels across New York City community districts using interactive Tableau visualizations.
 
-📊 Data Sources
-1. NYC Street Tree Census (2015)
+The goal is not to establish causation, but to uncover geographic patterns and statistical associations that can inform urban planning, environmental equity discussions, and public health insights. The analysis integrates NYC’s Street Tree Census data with district-level air pollution metrics (PM2.5 and NO₂) to generate data-driven visual storytelling.
 
-Source: NYC Department of Parks & Recreation (NYC Open Data)
-Scope: 683,788 street trees
+---
 
-Core Variables:
+## 📊 Datasets
 
-Species type
+### 1️⃣ NYC Street Tree Census (2015)
+**Source:** NYC Department of Parks & Recreation (NYC Open Data)  
+**Records:** 683,788 street trees  
 
-Diameter at breast height (DBH)
+**Key Fields:**
+- Tree species  
+- Diameter at breast height (DBH)  
+- Health condition  
+- Stewardship participation  
+- Physical stress indicators (stones, lights, grates, etc.)  
+- Latitude & longitude  
 
-Health condition
+> Note: Includes street trees only (excludes parks and private property).
 
-Stewardship participation
+---
 
-Physical stress indicators (e.g., stones, lights, grates)
+### 2️⃣ NYC Community Air Quality Dataset
+**Source:** NYC Department of Health & Mental Hygiene  
+**Metrics:** PM2.5 and NO₂  
+**Granularity:** Community District level  
+**Records:** ~18,000 observations across multiple years  
 
-Geographic coordinates (latitude/longitude)
+---
 
-Note: Dataset represents street trees only and excludes trees in parks or private properties.
+## 🛠 Data Preparation
 
-2. NYC Community Air Quality Dataset
+- Performed spatial joins using latitude/longitude coordinates  
+- Aggregated tree-level data to Community District boundaries  
+- Normalized tree density by district land area  
+- Integrated air quality metrics using standardized district identifiers  
+- Completed all preprocessing prior to Tableau ingestion  
 
-Source: NYC Department of Health & Mental Hygiene
-Measures: PM2.5 and NO₂ concentrations
-Granularity: Community District level
-Volume: ~18,000 observations across multiple years
+---
 
-🛠 Data Processing & Integration
+## 📈 Key Analyses & Visual Insights
 
-Performed spatial mapping using latitude and longitude coordinates
+### 🌿 Tree Density & Biodiversity
+- Higher tree coverage observed in Queens and Brooklyn; lower density in Manhattan  
+- Significant variation in species diversity across districts  
+- Dominance of a few species (e.g., London planetree) indicates potential biodiversity risk  
 
-Aggregated individual tree records to Community District boundaries
+### 🌳 Tree Health & Stewardship
+- Trees with active stewardship show higher proportions of “Good” health  
+- Districts with stronger stewardship engagement demonstrate improved overall tree condition  
+- Highlights the importance of community involvement in urban forestry  
 
-Calculated tree density normalized by district land area
+### 🏗 Environmental Stress Factors
+- ~21% of trees are affected by physical barriers (e.g., stones around tree beds)  
+- Additional stressors include trunk damage, lighting infrastructure, and root obstruction  
+- Suggests infrastructure-related impacts on long-term tree vitality  
 
-Integrated air pollution metrics using standardized district identifiers
+### 🌫 Air Quality Patterns
+- Higher PM2.5 concentrations near industrial zones and major traffic corridors  
+- Cleaner air near parks and waterfront areas  
+- Geographic disparities align with known environmental justice concerns  
 
-Completed all preprocessing and transformation steps prior to Tableau visualization
+---
 
-📈 Analytical Themes & Visual Insights
-Urban Tree Coverage & Biodiversity
+## 🔍 Key Takeaways
 
-Tree density mapping highlights greater street tree concentration in Queens and Brooklyn, with comparatively lower density in Manhattan.
+- Urban tree distribution and biodiversity vary significantly across NYC  
+- Community stewardship is positively associated with tree health  
+- Built infrastructure is a major stress factor for street trees  
+- Higher species diversity correlates with improved air quality (association, not causation)  
+- Visualization enables clearer understanding of complex urban-environment relationships  
 
-Species diversity varies significantly by district, suggesting uneven ecological resilience across the city.
+---
 
-Analysis of the top ten species reveals dominance by a small number of species (e.g., London planetree), raising potential biodiversity vulnerability concerns.
+## 🧰 Tools & Methods
 
-Tree Health & Community Stewardship
+- Tableau  
+- Geospatial mapping & spatial joins  
+- NYC Open Data  
+- Statistical regression (validation analysis)
 
-Trees supported by active stewards demonstrate higher proportions of “Good” health classifications.
+---
 
-Districts with greater stewardship intensity exhibit stronger health outcomes overall.
+## 🚀 Future Scope
 
-Findings emphasize the role of community involvement in sustaining urban forestry systems.
+This project provides a foundation for:
+- Causal inference modeling  
+- Longitudinal environmental analysis  
+- Urban sustainability research  
+- Policy-driven environmental justice studies  
 
-Infrastructure-Related Stressors
+---
 
-Approximately 21% of street trees are affected by structural barriers such as stones surrounding tree beds.
 
-Additional stress factors include trunk damage, nearby lighting infrastructure, and root obstructions.
-
-Results indicate that urban infrastructure directly influences tree vitality and longevity.
-
-Air Quality Distribution
-
-Elevated PM2.5 levels are concentrated near industrial areas and major traffic corridors.
-
-Improved air quality is observed near parks and waterfront zones.
-
-Geographic disparities align with established environmental justice patterns across NYC.
-
-🔎 Core Findings
-
-Street tree density and biodiversity show substantial variation across community districts.
-
-Stewardship engagement is positively associated with improved tree health outcomes.
-
-Built-environment constraints present measurable stress to urban trees.
-
-Higher species diversity is statistically associated with improved air quality indicators (association only; no causal claim).
-
-Interactive visualization enables clearer understanding of complex urban-environment relationships.
 <img width="1349" height="745" alt="image" src="https://github.com/user-attachments/assets/fff2228c-e02a-439e-8c3f-c7367acfa399" />
 
-The Visualizations and Dashboard created for this project explores the intersection of urban forestry and air quality in New York
-City by analysing tree distribution, biodiversity, health, and environmental stress
-indicators alongside district-level air pollution data. Rather than seeking causality, our
-aim was to uncover spatial and relational patterns that could inform environmental
-planning and policy.
-
-Through our analyses and visualizations, we identified notable disparities in tree density
-and species diversity across NYC’s community districts. Outer boroughs such as Queens
-and Brooklyn showed both high tree density and biodiversity, while central districts in
-Manhattan lagged, likely due to limited green infrastructure. The top 10 most common
-tree species were heavily dominated by a few types, such as the London planetree and
-honey locust, indicating a potential vulnerability to species-specific threats.
-Stress factor analysis revealed that over 21% of trees face physical barriers like stones,
-while issues such as lights and trunk damage further complicate tree health. Notably, our
-stewardship analysis demonstrated that trees cared for by even 1 or 2 stewards were
-more frequently in ‘Good’ condition, underscoring the importance of community
-involvement in urban greenery maintenance.
-
-The overlay of tree and air quality data brought forward compelling insights: districts with
-greater tree species diversity and higher tree density tended to exhibit lower levels of air
-pollution (PM2.5). Our regression analysis confirmed a statistically significant negative
-correlation between biodiversity and air pollution, with an R² value of 0.557 and a p-value
-< 0.0001. These findings support the notion that diverse and well-maintained urban
-forests can play a role in mitigating air pollution, while also fostering public health and
-environmental equity.
-
-In sum, our project highlights how data visualization and spatial analysis can bring clarity
-to complex urban systems, emphasizing the co-benefits of urban forestry not only for
-aesthetics and ecology but also for clean air and resilient communities. These insights
-can guide city planners, environmental agencies, and local communities in making
-informed, data-driven decisions to create greener and healthier urban environments.
