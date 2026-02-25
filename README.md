@@ -1,6 +1,4 @@
-## NYC Air Quality & Urban Tree Mapping Dashboard
-
-# 🌳 Urban Tree Distribution & Air Quality Analysis – NYC
+# Urban Tree Distribution & Air Quality Analysis – NYC
 
 ## 📌 Overview
 
